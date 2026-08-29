@@ -57,11 +57,11 @@ The system is designed to detect:
 - PASS/FAIL quality assessment
 - Suitable for industrial quality inspection
 
-## 📊 Project Output
+## 🔒 Project Confidentiality
 
-The trained model identifies defective regions and displays the detected defect type with bounding boxes.
+This project was developed as part of a real-world computer vision application. Due to confidentiality requirements, the original dataset, product images, source code, trained models, and production results are not publicly shared.
 
-> Detection screenshots and sample results can be added here.
+This repository provides a technical overview of the approach, technologies, workflow, and key features of the system.
 
 ## 🚀 Future Improvements
 
